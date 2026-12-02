@@ -9,6 +9,10 @@ Aplikasi catatan Android yang simpel dan lokal. Tanpa login, tanpa akun, tanpa c
 ## Fitur
 
 - **Catatan:** buat, lihat, edit, dan hapus catatan
+- **Folder:** kelompokkan catatan, pindahkan catatan terpilih, swipe untuk ganti folder, label folder di daftar semua catatan
+- **Urutan catatan:** pilihan urutan tersimpan
+- **Sampah:** catatan terhapus masuk recycle bin dengan masa simpan
+- **Cari di editor:** hasil pencarian di-highlight saat mengedit
 - **Kertas bergaris:** double-tap untuk masuk ke mode edit
 - **Warna catatan:** label warna dapat diatur per catatan
 - **Tema:** terang / gelap / ikuti sistem, plus 8 tema warna (Catetan, Catppuccin, Tokyo Night, Rosé Pine, Gruvbox, Kanagawa, One Dark, Ayu) di layar Tampilan
@@ -43,7 +47,7 @@ Aplikasi catatan Android yang simpel dan lokal. Tanpa login, tanpa akun, tanpa c
 
 ## Unduh
 
-Rilis terbaru: [Catetan v1.0.9](https://github.com/Nirune/Catetan/releases/latest). Versi sebelumnya ada di [halaman rilis](https://github.com/Nirune/Catetan/releases).
+Rilis terbaru: [Catetan v1.1.0](https://github.com/Nirune/Catetan/releases/latest). Versi sebelumnya ada di [halaman rilis](https://github.com/Nirune/Catetan/releases).
 
 ## Build
 
